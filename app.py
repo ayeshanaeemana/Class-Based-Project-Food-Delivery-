@@ -8,7 +8,7 @@ st.write("Welcome to your Streamlit App!")
 
 # Try to load the available CSV file
 try:
-    df = pd.read_csv("BEyMNP.csv")
+    df = pd.read_csv("food delivery.csv")
     st.subheader("Dataset Preview")
     st.dataframe(df.head())
     
